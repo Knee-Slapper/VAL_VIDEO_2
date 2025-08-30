@@ -1,0 +1,96 @@
+EXTENSION RECOMMENDATIONS.
+
+~~~
+The internet seems to be turning into a very anti-consumer industry these days.
+Every website is infested with ads, every company is stealing your personal information (and somehow it's legal), and every social media site is removing more and more control from the user to please advertisers.
+
+The following extensions should help make your browsing experience less unpleasant and bring you back to the wonderland that was the pre-dot-com-boom world wide web.
+Back to the days where people didn't use their real names on the interweb.
+Where you didn't have to sign in to use social media.
+To when you could leave your door unlocked.
+When you were less concerned about your data being stolen, and more concerned with avoiding groomers in AOL chat rooms.
+...
+A better time. 
+
+Although, I like to hope that the future will be a better time.
+
+Much love xoxo
+~~~
+
+BLOCKING ADVERTISEMENTS / SECURITY.
+
+ > U-Block Origin.
+	- General all-purpose ad-blocker.
+	- Works actively to block YouTube ads when YouTube implements new policies that "block" adblockers.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search
+	CHROME: https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm
+	WEBSITE: https://ublockorigin.com/
+ 
+ > SponsorBlock.
+	- Automatically skip sponsored segments in videos.
+	- Also, allows you to skip self-promo.
+	- Lots of customization options.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/sponsorblock/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search
+	CHROME: https://chromewebstore.google.com/detail/sponsorblock-for-youtube/mnjggcdmjocbbbhaepdhchncahnbgone?pli=1
+	WEBSITE: https://sponsor.ajay.app/
+
+ > ClearURLs.
+	- Removes tracker links from all URLs.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/clearurls/
+	CHROME: https://chromewebstore.google.com/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk?pli=1
+	GITHUB: https://github.com/ClearURLs/Addon
+
+ > Privacy Badger.
+	- General privacy and tracker blocking.
+	FIREFOX: https://addons.mozilla.org/firefox/downloads/latest/privacy-badger17/
+	CHROME: https://chromewebstore.google.com/detail/privacy-badger/pkehgijcmpdhfbdbbnkijodmdjhbjlgp
+	WEBSITE: https://privacybadger.org/
+
+
+GENERAL DE-SHITTIFYING THE MODERN INTERNET.
+
+ > Return YouTube Dislike.
+	- Shows dislikes on YouTube and adds customization for like/dislike bar.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/
+	CHROME: https://chromewebstore.google.com/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi?hl=en
+	WEBSITE: https://returnyoutubedislike.com/
+ 
+ > Enhancer for YouTube.
+	 - Offers incredibly customizable YouTube experience.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/
+	NOT WORKING FOR CHROME: https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle
+	WEBSITE: https://www.mrfdev.com/enhancer-for-youtube
+ 
+ > DeArrow (PAID) (kinda).
+	 - Makes video titles and thumbnails more accurate and less clickbait-y.
+	 - You can pay $1 for permanent access, or you can request access for free.
+	 - Might take a few days, but you will get access to everything without having to pay.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/dearrow/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search
+	CHROME: https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj
+	WEBSITE: https://dearrow.ajay.app/
+
+ > Indie Wiki Buddy.
+	- Automatically replaces Fnadom wikis in search results with community-operated wikis.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/indie-wiki-buddy/
+	CHROME: https://chromewebstore.google.com/detail/indie-wiki-buddy/fkagelmloambgokoeokbpihmgpkbgbfm
+	WEBSITE: https://getindie.wiki/
+
+
+MISCELLANEOUS.
+
+ > Tabby Cat.
+	 - ~(^._.)
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/tabby-cat-friend/
+	CHROME: https://chromewebstore.google.com/detail/tabby-cat/mefhakmgclhhfbdadeojlkbllmecialg?hl=en
+	WEBSITE: https://tabbycats.club/
+
+ > Duplicate Tab Shortcut.
+	- Pretty small extension that allows you to press Alt+Shit+D to duplicate your tab.
+	FIREFOX: https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-shortcut/
+	CHROME: https://chromewebstore.google.com/detail/duplicate-tab-shortcut/klehggjefofgiajjfpoebdidnpjmljhb
+	GITHUB: https://github.com/stefansundin/duplicate-tab
+
+ > Freetube.
+	- Not an extension, but still super useful. 
+	- Alternate YouTube player that allows you to more thoughtfully curate your feed and offers lots of quality-of-life features.
+	WEBSITE: https://freetubeapp.io/
